@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aisx-pytdf"
+version = "1.0.0"
+description = "Independent Python-native data-centric security platform"
+requires-python = ">=3.12"
+dependencies = ["pycryptodome==3.23.0"]
+
+[project.optional-dependencies]
+server = ["gunicorn==23.0.0"]
+
+[project.scripts]
+aisx-pytdf = "pytdf.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["pytdf*"]

@@ -1,0 +1,18 @@
+services:
+  kas:
+    build: .
+    environment:
+      PYTDF_STATE: /state
+      PYTDF_ISSUER: ${PYTDF_ISSUER:?set issuer}
+      PYTDF_AUDIENCE: ${PYTDF_AUDIENCE:?set audience}
+      PYTDF_KAS_PASSPHRASE: ${PYTDF_KAS_PASSPHRASE:?set passphrase}
+    volumes:
+      - ${PYTDF_HOST_STATE:?set absolute state directory}:/state
+    ports:
+      - "127.0.0.1:8080:8080"
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    restart: unless-stopped

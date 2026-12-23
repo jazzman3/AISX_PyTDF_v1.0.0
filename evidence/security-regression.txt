@@ -1,0 +1,25 @@
+test_01_roundtrip (test_system.System.test_01_roundtrip) ... ok
+test_02_unauthorised_attributes (test_system.System.test_02_unauthorised_attributes) ... ok
+test_03_tenant_isolation (test_system.System.test_03_tenant_isolation) ... ok
+test_04_explicit_deny (test_system.System.test_04_explicit_deny) ... ok
+test_05_role_separation (test_system.System.test_05_role_separation) ... ok
+test_06_policy_tamper (test_system.System.test_06_policy_tamper) ... ok
+test_07_binding_tamper (test_system.System.test_07_binding_tamper) ... ok
+test_08_cipher_tamper (test_system.System.test_08_cipher_tamper) ... ok
+test_09_wrong_recipient (test_system.System.test_09_wrong_recipient) ... ok
+test_10_invalid_jwt (test_system.System.test_10_invalid_jwt) ... ok
+test_11_expired_jwt (test_system.System.test_11_expired_jwt) ... ok
+test_12_wrong_audience (test_system.System.test_12_wrong_audience) ... ok
+test_13_unknown_key (test_system.System.test_13_unknown_key) ... ok
+test_14_no_overwrite (test_system.System.test_14_no_overwrite) ... ok
+test_15_archive_extra_member (test_system.System.test_15_archive_extra_member) ... ok
+test_16_audit (test_system.System.test_16_audit) ... ok
+test_17_https_default (test_system.System.test_17_https_default) ... ok
+test_18_revoke (test_system.System.test_18_revoke) ... ok
+test_19_revision_and_rotation (test_system.System.test_19_revision_and_rotation) ... ok
+test_20_audit_tamper (test_system.System.test_20_audit_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 112.582s
+
+OK
